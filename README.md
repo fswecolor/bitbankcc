@@ -1,4 +1,4 @@
-# waddle
+# bitbankcc
 
 ChatWork のユーザーアイコンを、指定した画像で置き換える UserScript です。
 
